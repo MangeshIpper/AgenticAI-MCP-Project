@@ -1,5 +1,6 @@
 langchain
 langgraph
 langsmith
-groq
 ipykernel
+python-dotenv
+langchain-groq
